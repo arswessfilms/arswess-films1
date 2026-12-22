@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arswess_Films | Photography, Videography &amp; DJ Services</title>
+  <meta name="description" content="Book Arswess_Films for event photography, cinematic videography, and live DJ services in [Your City / Region]. View portfolios, demo reels, and DJ mixes, or inquire about your date.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#09090b',
+            surface: '#121216',
+            accent: '#f59e0b',
+            accentHover: '#d97706',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Custom subtle audio visualizer animation */
+    @keyframes eqBounce {
+      0%, 100% { height: 20%; }
+      50% { height: 95%; }
+    }
+    .eq-bar {
+      animation: eqBounce 1s ease-in-out infinite;
+      animation-play-state: paused;
+    }
+    .playing .eq-bar {
+      animation-play-state: running;
+    }
+    .eq-bar:nth-child(2) { animation-delay: 0.15s; }
+    .eq-bar:nth-child(3) { animation-delay: 0.3s; }
+    .eq-bar:nth-child(4) { animation-delay: 0.45s; }
+    .eq-bar:nth-child(5) { animation-delay: 0.2s; }
+    .eq-bar:nth-child(6) { animation-delay: 0.35s; }
+    .eq-bar:nth-child(7) { animation-delay: 0.1s; }
+    .eq-bar:nth-child(8) { animation-delay: 0.4s; }
+
+    /* Custom subtle radial hero glow */
+    .hero-glow {
+      background: radial-gradient(circle at 50% 25%, rgba(245, 158, 11, 0.14), rgba(9, 9, 11, 0) 60%);
+    }
+  </style>
+</head>
+<body class="bg-obsidian text-zinc-100 font-sans antialiased selection:bg-amber-500/30 selection:text-amber-200 overflow-x-hidden">
+
+  <!-- Sticky Minimal Navigation Bar -->
+  <header class="sticky top-0 z-50 bg-obsidian/85 backdrop-blur-md border-b border-zinc-800/80">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-16">
+        <!-- Logo / Wordmark -->
+        <a href="#top" class="flex items-center gap-2 text-lg sm:text-xl font-bold tracking-tight text-white hover:text-amber-400 transition-colors">
+          <span class="w-2.5 h-2.5 rounded-full bg-amber-500 inline-block"></span>
+          <span>Arswess_Films</span>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-zinc-300">
+          <a href="#photo" class="hover:text-white transition-colors">Photo</a>
+          <a href="#video" class="hover:text-white transition-colors">Video</a>
+          <a href="#dj" class="hover:text-white transition-colors">DJ</a>
+          <a href="#about" class="hover:text-white transition-colors">About</a>
+          <a href="#book" class="px-4 py-2 rounded-full bg-amber-500 text-zinc-950 font-semibold hover:bg-amber-400 transition-colors">
+            Book
+          </a>
+        </nav>
+
+        <!-- Mobile Menu Button -->
+        <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg text-zinc-300 hover:text-white hover:bg-zinc-800/70 transition-colors">
+          <svg id="menuIconOpen" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/>
+          </svg>
+          <svg id="menuIconClose" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Nav Drawer -->
+    <div id="mobileMenu" class="hidden md:hidden border-t border-zinc-800/80 bg-obsidian/95 px-4 pt-3 pb-5 space-y-2">
+      <a href="#photo" class="block px-3 py-2 rounded-lg text-zinc-300 hover:text-white hover:bg-zinc-800/60 transition-colors mobile-link">Photo</a>
+      <a href="#video" class="block px-3 py-2 rounded-lg text-zinc-300 hover:text-white hover:bg-zinc-800/60 transition-colors mobile-link">Video</a>
+      <a href="#dj" class="block px-3 py-2 rounded-lg text-zinc-300 hover:text-white hover:bg-zinc-800/60 transition-colors mobile-link">DJ</a>
+      <a href="#about" class="block px-3 py-2 rounded-lg text-zinc-300 hover:text-white hover:bg-zinc-800/60 transition-colors mobile-link">About</a>
+      <a href="#book" class="block mt-2 text-center px-4 py-2.5 rounded-full bg-amber-500 text-zinc-950 font-semibold hover:bg-amber-400 transition-colors mobile-link">Book a Date</a>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="relative hero-glow pt-20 pb-20 sm:pt-28 sm:pb-28 px-4 sm:px-6 lg:px-8 border-b border-zinc-800/60">
+      <div class="max-w-4xl mx-auto text-center">
+        <!-- Location Badge -->
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 text-xs sm:text-sm text-zinc-300 mb-6">
+          <svg class="w-4 h-4 text-amber-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6-5.373-6-10a6 6 0 1112 0c0 4.627-6 10-6 10z"/>
+            <circle cx="12" cy="11" r="2"/>
+          </svg>
+          <span>[Your City / Region]</span>
+        </div>
+
+        <!-- Main Heading -->
+        <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold tracking-tight text-white mb-5">
+          Arswess_Films
+        </h1>
+
+        <!-- Tagline -->
+        <p class="text-lg sm:text-2xl font-medium text-amber-400 tracking-wide mb-6">
+          Photography &middot; Videography &middot; DJ Services
+        </p>
+
+        <p class="text-zinc-400 text-base sm:text-lg max-w-2xl mx-auto mb-10 leading-relaxed">
+          Crisp event coverage, cinematic highlight reels, and crowd-moving sets—all seamlessly coordinated under one creative roof.
+        </p>
+
+        <!-- Primary CTA -->
+        <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-12">
+          <a href="#book" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-amber-500 text-zinc-950 font-bold text-base hover:bg-amber-400 transition-all shadow-lg shadow-amber-500/20">
+            Book a Date
+          </a>
+        </div>
+
+        <!-- Quick Social Links Row -->
+        <div class="flex flex-wrap items-center justify-center gap-3 sm:gap-5 text-sm text-zinc-400">
+          <a href="https://instagram.com/Arswess_Films" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-zinc-900/70 border border-zinc-800 hover:border-amber-500/50 hover:text-white transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            <span>Instagram</span>
+          </a>
+          <a href="https://youtube.com/@Arswess_Films" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-zinc-900/70 border border-zinc-800 hover:border-amber-500/50 hover:text-white transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+            <span>YouTube</span>
+          </a>
+          <a href="https://tiktok.com/@Arswess_Films" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-zinc-900/70 border border-zinc-800 hover:border-amber-500/50 hover:text-white transition-colors">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1v-3.5a6.37 6.37 0 00-.79-.05A6.34 6.34 0 003.15 15.2a6.34 6.34 0 0010.86 4.46 6.27 6.27 0 001.86-4.48V8.81a8.26 8.26 0 004.72 1.48V6.84a4.86 4.86 0 01-1-.15z"/></svg>
+            <span>TikTok</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Photography Showcase Section -->
+    <section id="photo" class="py-20 px-4 sm:px-6 lg:px-8 border-b border-zinc-800/60">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between mb-10 gap-4">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-amber-500 mb-2">Portfolio</p>
+            <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight">Photography Showcase</h2>
+          </div>
+          <a href="https://instagram.com/Arswess_Films" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-sm font-medium text-amber-400 hover:text-amber-300 transition-colors">
+            <span>Full portfolio on Instagram</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+          </a>
+        </div>
+
+        <!-- 6-Card Responsive Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+          <!-- Photo Card 1 -->
+          <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-surface border border-zinc-800">
+            <img src="https://placehold.co/800x600/18181b/f59e0b?text=Event+Atmosphere" alt="Event photography capturing live crowd atmosphere and ambient stage lighting by Arswess_Films" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-80 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Live Events</p>
+              <p class="text-white font-semibold text-base">Stage Lights &amp; Crowd Energy</p>
+            </div>
+          </div>
+          <!-- Photo Card 2 -->
+          <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-surface border border-zinc-800">
+            <img src="https://placehold.co/800x600/141418/e4e4e7?text=Wedding+Moments" alt="Candid wedding ceremony and reception photography by Arswess_Films" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-80 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Weddings</p>
+              <p class="text-white font-semibold text-base">Candid Golden Hour Portraits</p>
+            </div>
+          </div>
+          <!-- Photo Card 3 -->
+          <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-surface border border-zinc-800">
+            <img src="https://placehold.co/800x600/1f1b16/fbbf24?text=Nightlife+%26+DJ" alt="Nightlife and DJ booth photography with moody lighting by Arswess_Films" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-80 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Nightlife</p>
+              <p class="text-white font-semibold text-base">Late-Night Booth Sessions</p>
+            </div>
+          </div>
+          <!-- Photo Card 4 -->
+          <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-surface border border-zinc-800">
+            <img src="https://placehold.co/800x600/121216/a1a1aa?text=Creative+Portraits" alt="Editorial and creative portrait photography session by Arswess_Films" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-80 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Portraits</p>
+              <p class="text-white font-semibold text-base">Editorial &amp; Brand Shoots</p>
+            </div>
+          </div>
+          <!-- Photo Card 5 -->
+          <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-surface border border-zinc-800">
+            <img src="https://placehold.co/800x600/18181b/f59e0b?text=Celebrations" alt="Private party and celebration photography capturing guest reactions by Arswess_Films" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-80 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Celebrations</p>
+              <p class="text-white font-semibold text-base">Birthdays &amp; Private Parties</p>
+            </div>
+          </div>
+          <!-- Photo Card 6 -->
+          <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-surface border border-zinc-800">
+            <img src="https://placehold.co/800x600/141418/e4e4e7?text=Community+Events" alt="Local community event and outdoor festival photography by Arswess_Films" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/85 via-black/20 to-transparent opacity-80 sm:opacity-0 sm:group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+              <p class="text-xs font-semibold uppercase tracking-wider text-amber-400">Community</p>
+              <p class="text-white font-semibold text-base">Festivals &amp; Gatherings</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Videography Reel Section -->
+    <section id="video" class="py-20 px-4 sm:px-6 lg:px-8 bg-surface/40 border-b border-zinc-800/60">
+      <div class="max-w-5xl mx-auto">
+        <div class="text-center mb-10">
+          <p class="text-xs font-semibold uppercase tracking-widest text-amber-500 mb-2">Motion</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-4">Videography Reel</h2>
+          <p class="text-zinc-400 text-base sm:text-lg max-w-2xl mx-auto">
+            Cinematic storytelling tailored for <span class="text-zinc-200 font-medium">event recaps, music videos, weddings, and brand promos</span>.
+          </p>
+        </div>
+
+        <!-- 16:9 Video Preview Placeholder -->
+        <div class="relative aspect-video rounded-3xl overflow-hidden bg-zinc-900 border border-zinc-800 shadow-2xl group cursor-pointer" id="videoPreviewCard" role="button" tabindex="0" aria-label="Play Arswess_Films Demo Reel Preview">
+          <img src="https://placehold.co/1280x720/111115/3f3f46?text=Arswess_Films+Demo+Reel+(16:9)" alt="Arswess_Films videography demo reel preview" class="w-full h-full object-cover opacity-80 group-hover:opacity-95 transition-opacity">
+          <div class="absolute inset-0 bg-black/35 flex flex-col items-center justify-center p-6 text-center">
+            <div class="w-16 h-16 sm:w-20 sm:h-20 rounded-full bg-amber-500 text-zinc-950 flex items-center justify-center shadow-xl shadow-amber-500/25 transform group-hover:scale-110 transition-transform mb-4">
+              <svg class="w-7 h-7 sm:w-9 sm:h-9 ml-1" fill="currentColor" viewBox="0 0 24 24">
+                <path d="M8 5v14l11-7z"/>
+              </svg>
+            </div>
+            <span class="text-white font-bold text-lg sm:text-xl tracking-tight">2026 Demo Reel</span>
+            <span class="text-zinc-300 text-xs sm:text-sm mt-1">Embed your unlisted YouTube or Vimeo link here</span>
+          </div>
+        </div>
+
+        <!-- Inline Toast/Modal note for Demo Reel preview -->
+        <div id="reelMessage" class="hidden mt-4 p-4 rounded-xl bg-amber-500/10 border border-amber-500/30 text-amber-200 text-sm text-center">
+          Replace this placeholder card with your YouTube or Vimeo <code>&lt;iframe&gt;</code> embed code to play your live demo reel directly on the page.
+        </div>
+      </div>
+    </section>
+
+    <!-- DJ Sets & Live Audio Section -->
+    <section id="dj" class="py-20 px-4 sm:px-6 lg:px-8 border-b border-zinc-800/60">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center mb-10">
+          <p class="text-xs font-semibold uppercase tracking-widest text-amber-500 mb-2">Live Sound</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-4">DJ Sets &amp; Live Audio</h2>
+          <p class="text-zinc-400 text-base sm:text-lg max-w-2xl mx-auto">
+            Preview the transitions, pacing, and energy behind the decks before you lock in your date.
+          </p>
+        </div>
+
+        <!-- Interactive Audio Player UI Card (Link-Attachable) -->
+        <div id="audioPlayerCard" class="bg-surface border border-zinc-800 rounded-3xl p-6 sm:p-8 shadow-2xl">
+          <div class="flex flex-col sm:flex-row items-center gap-6">
+            <!-- Cover Art Placeholder -->
+            <div class="relative w-28 h-28 sm:w-32 sm:h-32 shrink-0 rounded-2xl bg-gradient-to-br from-amber-500/20 via-zinc-800 to-zinc-900 border border-zinc-700/80 flex items-center justify-center overflow-hidden">
+              <div class="flex items-end gap-1 h-12 px-3">
+                <div class="eq-bar w-1.5 bg-amber-500 rounded-full h-3"></div>
+                <div class="eq-bar w-1.5 bg-amber-400 rounded-full h-6"></div>
+                <div class="eq-bar w-1.5 bg-amber-500 rounded-full h-4"></div>
+                <div class="eq-bar w-1.5 bg-amber-300 rounded-full h-8"></div>
+                <div class="eq-bar w-1.5 bg-amber-500 rounded-full h-5"></div>
+                <div class="eq-bar w-1.5 bg-amber-400 rounded-full h-7"></div>
+                <div class="eq-bar w-1.5 bg-amber-500 rounded-full h-4"></div>
+                <div class="eq-bar w-1.5 bg-amber-300 rounded-full h-6"></div>
+              </div>
+            </div>
+
+            <!-- Track Details & Attached Link Controls -->
+            <div class="flex-1 w-full text-center sm:text-left">
+              <p class="text-xs font-semibold uppercase tracking-widest text-amber-400 mb-1">Featured Mix &middot; Arswess_Films</p>
+              <h3 class="text-xl sm:text-2xl font-bold text-white mb-3">Live Event &amp; Open Format Mix</h3>
+
+              <!-- Genre Tags -->
+              <div class="flex flex-wrap justify-center sm:justify-start gap-2 mb-5">
+                <span class="px-3 py-1 rounded-full bg-zinc-900 border border-zinc-700 text-xs font-medium text-zinc-300">Open Format</span>
+                <span class="px-3 py-1 rounded-full bg-zinc-900 border border-zinc-700 text-xs font-medium text-zinc-300">Hip-Hop</span>
+                <span class="px-3 py-1 rounded-full bg-zinc-900 border border-zinc-700 text-xs font-medium text-zinc-300">House</span>
+                <span class="px-3 py-1 rounded-full bg-zinc-900 border border-zinc-700 text-xs font-medium text-zinc-300">Weddings &amp; Private Events</span>
+              </div>
+
+              <!-- Link Action Row -->
+              <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 mb-4">
+                <a id="mixOpenLink" href="#" target="_blank" rel="noopener noreferrer" aria-disabled="true" class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-full bg-amber-500 hover:bg-amber-400 text-zinc-950 font-semibold text-sm transition-colors shadow-lg shadow-amber-500/20 opacity-60 pointer-events-none">
+                  <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 3h7v7m0-7L10 14m-4 0H5a2 2 0 00-2 2v3a2 2 0 002 2h3a2 2 0 002-2v-1"/></svg>
+                  <span id="mixOpenLabel">Attach Mix Link</span>
+                </a>
+                <button id="toggleMixEditorBtn" type="button" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-full bg-zinc-900 border border-zinc-700 hover:border-amber-500/60 text-zinc-200 text-sm font-medium transition-colors">
+                  <svg class="w-4 h-4 text-amber-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"/></svg>
+                  <span>Edit / Attach Link</span>
+                </button>
+              </div>
+
+              <!-- Quick Link Attachment Form -->
+              <div id="mixLinkEditor" class="space-y-2.5">
+                <div class="flex flex-col sm:flex-row gap-2">
+                  <input id="mixUrlInput" type="url" placeholder="Paste SoundCloud, Mixcloud, YouTube, Drive, or .mp3 link..." class="flex-1 px-4 py-2.5 rounded-xl bg-zinc-900 border border-zinc-700 text-sm text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+                  <button id="saveMixUrlBtn" type="button" class="px-5 py-2.5 rounded-xl bg-zinc-800 hover:bg-zinc-700 text-white text-sm font-semibold transition-colors shrink-0">
+                    Save Link
+                  </button>
+                </div>
+                <p id="mixLinkStatus" class="text-xs text-zinc-400">
+                  Tip: Paste a URL above or set <code class="text-amber-300">DEFAULT_MIX_URL</code> in the script below.
+                </p>
+              </div>
+
+              <!-- Native Audio Player (shown automatically when a direct audio file link is attached) -->
+              <audio id="mixAudioEl" controls class="hidden w-full mt-4 rounded-xl accent-amber-500"></audio>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 px-4 sm:px-6 lg:px-8 border-b border-zinc-800/60">
+      <div class="max-w-4xl mx-auto">
+        <div class="bg-surface border border-zinc-800 rounded-3xl p-8 sm:p-12 text-center sm:text-left flex flex-col sm:flex-row items-center gap-8">
+          <div class="w-28 h-28 sm:w-36 sm:h-36 shrink-0 rounded-2xl overflow-hidden border border-zinc-700 bg-zinc-900">
+            <img src="https://placehold.co/400x400/18181b/f59e0b?text=AF" alt="Arswess_Films behind the scenes portrait placeholder" class="w-full h-full object-cover">
+          </div>
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-widest text-amber-500 mb-2">About</p>
+            <h2 class="text-2xl sm:text-3xl font-bold text-white mb-4">About Arswess_Films</h2>
+            <p class="text-zinc-300 text-base sm:text-lg leading-relaxed">
+              Arswess_Films brings photography, videography, and DJ entertainment together under one roof. Whether you need crisp event coverage, a dynamic highlight reel, or a crowd-moving set on the decks, the goal is simple: capture the energy cleanly and keep the night flowing seamlessly. Available for private events, celebrations, creative shoots, and community gatherings across [City/Region].
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Booking Inquiry Section -->
+    <section id="book" class="py-20 px-4 sm:px-6 lg:px-8 bg-surface/40">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-10">
+          <p class="text-xs font-semibold uppercase tracking-widest text-amber-500 mb-2">Inquiries</p>
+          <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mb-3">Let's Lock In Your Date</h2>
+          <p class="text-zinc-400 text-base sm:text-lg">
+            Share a few quick details below and we'll follow up with availability and a custom quote.
+          </p>
+        </div>
+
+        <!-- Booking Form Card -->
+        <div class="bg-surface border border-zinc-800 rounded-3xl p-6 sm:p-10 shadow-2xl">
+          <form id="bookingForm" class="space-y-6">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label for="contact" class="block text-sm font-medium text-zinc-200 mb-2">Name &amp; Email / Phone <span class="text-amber-500">*</span></label>
+                <input type="text" id="contact" name="contact" required placeholder="Alex Rivera — alex@email.com" class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+              </div>
+              <div>
+                <label for="eventType" class="block text-sm font-medium text-zinc-200 mb-2">Event Type <span class="text-amber-500">*</span></label>
+                <input type="text" id="eventType" name="eventType" required placeholder="Wedding, Birthday, Corporate, Shoot..." class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+              <div>
+                <label for="dateWindow" class="block text-sm font-medium text-zinc-200 mb-2">Date &amp; Time Window <span class="text-amber-500">*</span></label>
+                <input type="text" id="dateWindow" name="dateWindow" required placeholder="e.g., June 14, 2026 · 5 PM – 11 PM" class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+              </div>
+              <div>
+                <label for="venue" class="block text-sm font-medium text-zinc-200 mb-2">Venue / Location</label>
+                <input type="text" id="venue" name="venue" placeholder="City, Venue Name, or Outdoor Area" class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+              </div>
+            </div>
+
+            <!-- Services Needed (Single Selection) -->
+            <div>
+              <span class="block text-sm font-medium text-zinc-200 mb-3">Services Needed <span class="text-amber-500">*</span></span>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+                <label class="flex items-center gap-2.5 p-3 rounded-xl bg-zinc-900 border border-zinc-700 hover:border-amber-500/50 cursor-pointer transition-colors">
+                  <input type="radio" name="services" value="Photography" required class="w-4 h-4 accent-amber-500">
+                  <span class="text-sm text-zinc-200">Photography</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-3 rounded-xl bg-zinc-900 border border-zinc-700 hover:border-amber-500/50 cursor-pointer transition-colors">
+                  <input type="radio" name="services" value="Videography" required class="w-4 h-4 accent-amber-500">
+                  <span class="text-sm text-zinc-200">Videography</span>
+                </label>
+                <label class="flex items-center gap-2.5 p-3 rounded-xl bg-zinc-900 border border-zinc-700 hover:border-amber-500/50 cursor-pointer transition-colors">
+                  <input type="radio" name="services" value="DJ" required class="w-4 h-4 accent-amber-500">
+                  <span class="text-sm text-zinc-200">DJ</span>
+                </label>
+              </div>
+            </div>
+
+            <div>
+              <label for="guestsVibe" class="block text-sm font-medium text-zinc-200 mb-2">Estimated Guest Count &amp; Vibe</label>
+              <input type="text" id="guestsVibe" name="guestsVibe" placeholder="e.g., ~100 guests · High-energy open format" class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent">
+            </div>
+
+            <div>
+              <label for="notes" class="block text-sm font-medium text-zinc-200 mb-2">Additional Notes / Budget Range</label>
+              <textarea id="notes" name="notes" rows="4" placeholder="Special requests, shot list, song genres, or estimated budget..." class="w-full px-4 py-3 rounded-xl bg-zinc-900 border border-zinc-700 text-white placeholder-zinc-500 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-transparent resize-y"></textarea>
+            </div>
+
+            <button type="submit" class="w-full py-4 rounded-xl bg-amber-500 hover:bg-amber-400 text-zinc-950 font-bold text-base transition-colors shadow-lg shadow-amber-500/20">
+              Send Booking Inquiry
+            </button>
+          </form>
+
+          <!-- Confirmation State -->
+          <div id="confirmationState" class="hidden text-center py-8 px-4">
+            <div class="w-16 h-16 rounded-full bg-amber-500/20 border border-amber-500/40 text-amber-400 flex items-center justify-center mx-auto mb-5">
+              <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/>
+              </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-white mb-2">Inquiry Received!</h3>
+            <p class="text-zinc-300 max-w-md mx-auto mb-6 leading-relaxed">
+              Thanks for reaching out to <span class="text-amber-400 font-semibold">Arswess_Films</span>. We'll review your event details and get back to you shortly.
+            </p>
+            <p id="confirmationSummary" class="text-xs text-zinc-400 bg-zinc-900/80 border border-zinc-800 rounded-xl p-4 max-w-md mx-auto mb-6 text-left"></p>
+            <button id="resetFormBtn" type="button" class="px-6 py-2.5 rounded-full bg-zinc-800 hover:bg-zinc-700 text-zinc-100 text-sm font-medium transition-colors">
+              Send Another Inquiry
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-zinc-800/80 py-10 px-4 sm:px-6 lg:px-8 bg-obsidian">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-zinc-400">
+      <div class="font-semibold text-zinc-200">&copy; 2026 Arswess_Films</div>
+      <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-2">
+        <a href="mailto:booking@arswessfilms.com" class="hover:text-amber-400 transition-colors">booking@arswessfilms.com</a>
+        <span>Serving [Your City / Region] &amp; Beyond</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Optional: hardcode a default mix link here if you want it baked into the file
+    const DEFAULT_MIX_URL = '';
+    const MIX_STORAGE_KEY = 'arswess_films_open_format_mix_url';
+
+    // Mobile navigation toggle
+    const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    const menuIconOpen = document.getElementById('menuIconOpen');
+    const menuIconClose = document.getElementById('menuIconClose');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    mobileMenuBtn.addEventListener('click', () => {
+      const isHidden = mobileMenu.classList.toggle('hidden');
+      menuIconOpen.classList.toggle('hidden', !isHidden);
+      menuIconClose.classList.toggle('hidden', isHidden);
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        menuIconOpen.classList.remove('hidden');
+        menuIconClose.classList.add('hidden');
+      });
+    });
+
+    // Videography reel preview click note
+    const videoPreviewCard = document.getElementById('videoPreviewCard');
+    const reelMessage = document.getElementById('reelMessage');
+    videoPreviewCard.addEventListener('click', () => {
+      reelMessage.classList.toggle('hidden');
+    });
+    videoPreviewCard.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        reelMessage.classList.toggle('hidden');
+      }
+    });
+
+    // Live Event & Open Format Mix — Link Attachment Controller
+    const mixOpenLink = document.getElementById('mixOpenLink');
+    const mixOpenLabel = document.getElementById('mixOpenLabel');
+    const toggleMixEditorBtn = document.getElementById('toggleMixEditorBtn');
+    const mixLinkEditor = document.getElementById('mixLinkEditor');
+    const mixUrlInput = document.getElementById('mixUrlInput');
+    const saveMixUrlBtn = document.getElementById('saveMixUrlBtn');
+    const mixLinkStatus = document.getElementById('mixLinkStatus');
+    const mixAudioEl = document.getElementById('mixAudioEl');
+    const audioPlayerCard = document.getElementById('audioPlayerCard');
+
+    function isDirectAudioUrl(url) {
+      return /\.(mp3|wav|ogg|m4a|aac)(\?.*)?$/i.test(url);
+    }
+
+    function applyMixUrl(rawUrl) {
+      const url = (rawUrl || '').trim();
+      mixUrlInput.value = url;
+
+      if (!url) {
+        mixOpenLink.href = '#';
+        mixOpenLink.setAttribute('aria-disabled', 'true');
+        mixOpenLink.classList.add('opacity-60', 'pointer-events-none');
+        mixOpenLabel.textContent = 'Attach Mix Link';
+        mixLinkStatus.textContent = 'No mix link attached yet.';
+        mixAudioEl.classList.add('hidden');
+        mixAudioEl.removeAttribute('src');
+        audioPlayerCard.classList.remove('playing');
+        return;
+      }
+
+      mixOpenLink.href = url;
+      mixOpenLink.removeAttribute('aria-disabled');
+      mixOpenLink.classList.remove('opacity-60', 'pointer-events-none');
+      mixOpenLabel.textContent = 'Listen to Mix';
+      mixLinkStatus.textContent = `Attached: ${url}`;
+
+      if (isDirectAudioUrl(url)) {
+        mixAudioEl.src = url;
+        mixAudioEl.classList.remove('hidden');
+      } else {
+        mixAudioEl.classList.add('hidden');
+        mixAudioEl.removeAttribute('src');
+        audioPlayerCard.classList.remove('playing');
+      }
+    }
+
+    mixAudioEl.addEventListener('play', () => audioPlayerCard.classList.add('playing'));
+    mixAudioEl.addEventListener('pause', () => audioPlayerCard.classList.remove('playing'));
+    mixAudioEl.addEventListener('ended', () => audioPlayerCard.classList.remove('playing'));
+
+    toggleMixEditorBtn.addEventListener('click', () => {
+      mixLinkEditor.classList.toggle('hidden');
+      if (!mixLinkEditor.classList.contains('hidden')) {
+        mixUrlInput.focus();
+      }
+    });
+
+    saveMixUrlBtn.addEventListener('click', () => {
+      const url = mixUrlInput.value.trim();
+      if (url && !/^https?:\/\//i.test(url)) {
+        mixLinkStatus.textContent = 'Please enter a valid link starting with https:// or http://';
+        return;
+      }
+      try {
+        if (url) {
+          localStorage.setItem(MIX_STORAGE_KEY, url);
+        } else {
+          localStorage.removeItem(MIX_STORAGE_KEY);
+        }
+      } catch (_) {}
+      applyMixUrl(url);
+    });
+
+    mixUrlInput.addEventListener('keydown', (e) => {
+      if (e.key === 'Enter') {
+        e.preventDefault();
+        saveMixUrlBtn.click();
+      }
+    });
+
+    // Load saved link or fallback constant
+    let savedMixUrl = DEFAULT_MIX_URL;
+    try {
+      savedMixUrl = localStorage.getItem(MIX_STORAGE_KEY) || DEFAULT_MIX_URL;
+    } catch (_) {}
+    applyMixUrl(savedMixUrl);
+
+    // Booking Form Submission & Confirmation State
+    const bookingForm = document.getElementById('bookingForm');
+    const confirmationState = document.getElementById('confirmationState');
+    const confirmationSummary = document.getElementById('confirmationSummary');
+    const resetFormBtn = document.getElementById('resetFormBtn');
+
+    bookingForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const contact = document.getElementById('contact').value.trim();
+      const eventType = document.getElementById('eventType').value.trim();
+      const dateWindow = document.getElementById('dateWindow').value.trim();
+      const selectedService = document.querySelector('input[name="services"]:checked');
+      const serviceText = selectedService ? selectedService.value : 'Not specified';
+      confirmationSummary.innerHTML = `
+        <strong>Contact:</strong> ${contact}<br>
+        <strong>Event:</strong> ${eventType}<br>
+        <strong>Date/Time:</strong> ${dateWindow}<br>
+        <strong>Services:</strong> ${serviceText}
+      `;
+
+      bookingForm.classList.add('hidden');
+      confirmationState.classList.remove('hidden');
+    });
+
+    resetFormBtn.addEventListener('click', () => {
+      bookingForm.reset();
+      confirmationState.classList.add('hidden');
+      bookingForm.classList.remove('hidden');
+    });
+  </script>
+</body>
+</html>
